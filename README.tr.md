@@ -1,6 +1,9 @@
 <p align="right"><a href="README.md">English</a> · <b>Türkçe</b></p>
 
-<p align="center"><img src="images/tr/banner.webp" alt="ZenoByte" width="100%"></p>
+<h1 align="center">ZenoByte: Albion Online Bot</h1>
+<p align="center"><b>Albion Online için toplama botu, balık botu, avcılık, taşımacılık ve pazar aracı. Telegram’dan kontrol edilir.</b></p>
+
+<p align="center"><img src="images/tr/banner.webp" alt="ZenoByte, Albion Online toplama ve balık botu" width="100%"></p>
 
 <p align="center">
 <a href="https://discord.gg/ycGd547kZy"><img src="https://img.shields.io/badge/1%20g%C3%BCn%20%C3%BCcretsiz%20dene-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="1 gün ücretsiz dene"></a>
@@ -9,11 +12,11 @@
 <a href="https://zenobyte-albion.web.app/destek"><img src="https://img.shields.io/badge/Destek-334155?style=for-the-badge" alt="Destek"></a>
 </p>
 
-**ZenoByte**, Albion Online için Windows panelidir. Rotanı haritada çizersin ya da yalnız kaynağı ve seviyeyi seçersin, gerisini panel yapar. Çantan dolunca bankaya gider, aletin eskiyince tamire uğrar, kaldığı yerden devam eder. Bilgisayarın başında değilken her şeyi telefonundan, Telegram üzerinden yönetirsin.
+**ZenoByte**, Windows için bir Albion Online botudur. Rotanı haritada çizersin ya da yalnız kaynağı ve seviyeyi seçersin, gerisini bot yapar. Çantan dolunca bankaya gider, aletin eskiyince tamire uğrar, kaldığı yerden devam eder. Bilgisayarın başında değilken her şeyi telefonundan, Telegram üzerinden yönetirsin.
 
 Panel Türkçe ve İngilizcedir.
 
-## 🎁 1 gün ücretsiz dene
+## 🎁 Albion botunu 1 gün ücretsiz dene
 
 1. **[Discord sunucumuza katıl](https://discord.gg/ycGd547kZy).**
 2. **🔑・verify-license** kanalında **1 Day Free Trial** butonuna bas. Anahtarın yalnız sana görünen bir mesajla gelir.
@@ -22,46 +25,46 @@ Panel Türkçe ve İngilizcedir.
 
 > Deneme, Discord hesabı ve bilgisayar başına bir kez alınır. Discord hesabının en az 7 günlük olması gerekir. Deneme süren boyunca sunucuda kal, ayrılırsan anahtarın iptal olur.
 
-## Neler yapar?
+## Albion botu neler yapar?
 
-### 🗺️ Canlı harita
+### 🗺️ Canlı harita ve radar
 
 Bulunduğun bölgeyi, çevrendeki kaynakları, mobları ve oyuncuları tek haritada görürsün. Neyin görüneceğini filtrelerle sen seçersin.
 
-<p align="center"><img src="images/tr/map.webp" alt="🗺️ Canlı harita" width="620"></p>
+<p align="center"><img src="images/tr/map.webp" alt="Albion Online kaynak haritası" width="620"></p>
 
-### 🦌 Avcılık turu
+### 🦌 Albion deri ve avcılık botu
 
 Deri ve seviyeyi seç, haritayı seç, **Başlat**’a bas. Hayvanların en sık çıktığı yerleri sırayla gezer, keser, yüzer ve sonrakine geçer.
 
-<p align="center"><img src="images/tr/hunting.webp" alt="🦌 Avcılık turu" width="620"></p>
+<p align="center"><img src="images/tr/hunting.webp" alt="Albion Online avcılık ve deri botu" width="620"></p>
 
-### ⛏️ Kaynak toplama
+### ⛏️ Albion toplama (gather) botu
 
 Maden, odun, taş ya da lif. Sana en yakın uygun haritaları listeler, seçtiğin seviyeyi toplar. Kendi rotanı çizmek istersen rota editörü de var.
 
-<p align="center"><img src="images/tr/gathering.webp" alt="⛏️ Kaynak toplama" width="620"></p>
+<p align="center"><img src="images/tr/gathering.webp" alt="Albion Online toplama botu" width="620"></p>
 
-### 🎣 Balıkçılık
+### 🎣 Albion balık (fishing) botu
 
 Bulunduğun haritadaki sürü ve hazine noktalarını dolaşır, oltayı uzaklığa göre atar ve mini oyunu oynar. Sürü bitince sıradakine geçer.
 
-<p align="center"><img src="images/tr/fishing.webp" alt="🎣 Balıkçılık" width="620"></p>
+<p align="center"><img src="images/tr/fishing.webp" alt="Albion Online balık botu" width="620"></p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 📈 Ticaret
+### 📈 Pazar ve ticaret
 
 Şehirler arası kârı vergi ve ücret düşülmüş olarak gösterir. Normal fiyatının çok altındaki ilanları ayrıca listeler.
 
-<img src="images/tr/trading.webp" alt="📈 Ticaret" width="100%">
+<img src="images/tr/trading.webp" alt="Albion Online pazar kâr listesi" width="100%">
 
 </td>
 <td width="50%" valign="top">
 
-### 🚚 Taşımacılık
+### 🚚 Taşıma botu
 
 İki nokta arasındaki yolu bölge rengine göre hesaplar. İzin vermediğin renkteki bölgelerden geçmez.
 
@@ -91,7 +94,7 @@ Saldırıya karşılık vermeyi ya da uzaklaşmayı sen seçersin. Oyunculardan 
 </tr>
 </table>
 
-## 📱 Telegram’dan kontrol
+## 📱 Botu Telegram’dan kontrol et
 
 Panelini Telegram’a bağla, evde olmasan da kontrol sende kalsın. Bot yalnız senin hesabına cevap verir.
 
@@ -124,6 +127,20 @@ Komutlar: `/durum` `/ekran` `/rotalar` `/dur`
 3. Lisans anahtarınla giriş yap. Süren ilk girişte başlar.
 
 Güncellemeler launcher’dan gelir.
+
+## Sık sorulanlar
+
+**Bu bir Albion Online hilesi (hack) mi?**<br>
+Çoğu kişi bu adla arıyor, ama ZenoByte hesabına gümüş ya da eşya eklemez. Bir bottur: senin yerine toplar, balık tutar, avlanır, yol gider ve çevrendekileri canlı haritada gösterir.
+
+**Albion botu ücretsiz mi?**<br>
+Discord sunucumuz üzerinden 1 gün ücretsiz deneyebilirsin. Sonrası için lisans gerekir.
+
+**Toplama botu hangi kaynakları toplar?**<br>
+Maden, odun, taş, lif ve deri. Seviyeyi sen seçersin.
+
+**Hesabım ban yer mi?**<br>
+Bu ihtimal var. Bot kullanmak oyunun kurallarına aykırı olabilir.
 
 ## 💬 Discord
 

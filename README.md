@@ -1,6 +1,9 @@
 <p align="right"><b>English</b> · <a href="README.tr.md">Türkçe</a></p>
 
-<p align="center"><img src="images/en/banner.webp" alt="ZenoByte" width="100%"></p>
+<h1 align="center">ZenoByte: Albion Online Bot</h1>
+<p align="center"><b>Gathering bot, fishing bot, hunting, transport and market tool for Albion Online, with Telegram control</b></p>
+
+<p align="center"><img src="images/en/banner.webp" alt="ZenoByte, Albion Online bot for gathering and fishing" width="100%"></p>
 
 <p align="center">
 <a href="https://discord.gg/ycGd547kZy"><img src="https://img.shields.io/badge/Try%20free%20for%201%20day-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Try free for 1 day"></a>
@@ -9,11 +12,11 @@
 <a href="https://zenobyte-albion.web.app/destek"><img src="https://img.shields.io/badge/Support-334155?style=for-the-badge" alt="Support"></a>
 </p>
 
-**ZenoByte** is a Windows panel for Albion Online. Draw your route on the map, or just pick a resource and a tier, and the panel does the rest. It goes to the bank when your bag is full, visits the repair station when your tools wear out and picks up where it left off. Away from your computer? Run everything from your phone through Telegram.
+**ZenoByte** is an Albion Online bot for Windows. Draw your route on the map, or just pick a resource and a tier, and the panel does the rest. It goes to the bank when your bag is full, visits the repair station when your tools wear out and picks up where it left off. Away from your computer? Run everything from your phone through Telegram.
 
 The panel is available in English and Turkish.
 
-## 🎁 Try it free for 1 day
+## 🎁 Free Albion bot trial for 1 day
 
 1. **[Join our Discord server](https://discord.gg/ycGd547kZy).**
 2. Select **1 Day Free Trial** in the **🔑・verify-license** channel. Your key arrives in a message only you can see.
@@ -22,46 +25,46 @@ The panel is available in English and Turkish.
 
 > One trial per Discord account and per computer. Your Discord account must be at least 7 days old. Stay in the server during your trial: if you leave, the key is cancelled.
 
-## What it does
+## What the Albion bot does
 
-### 🗺️ Live map
+### 🗺️ Live map and radar
 
 See your zone and the resources, mobs and players around you on one map. Filters let you choose what is shown.
 
-<p align="center"><img src="images/en/map.webp" alt="🗺️ Live map" width="620"></p>
+<p align="center"><img src="images/en/map.webp" alt="Albion Online live map with resources" width="620"></p>
 
-### 🦌 Hunting tour
+### 🦌 Albion hide hunting bot
 
 Pick hide and a tier, pick a map and press **Start**. It visits the places where the animals spawn most, kills, skins and moves on to the next one.
 
-<p align="center"><img src="images/en/hunting.webp" alt="🦌 Hunting tour" width="620"></p>
+<p align="center"><img src="images/en/hunting.webp" alt="Albion Online hide hunting bot" width="620"></p>
 
-### ⛏️ Gathering
+### ⛏️ Albion gathering bot
 
 Ore, wood, rock or fiber. It lists the nearest suitable maps and gathers the tier you chose. Prefer your own path? There is a route editor too.
 
-<p align="center"><img src="images/en/gathering.webp" alt="⛏️ Gathering" width="620"></p>
+<p align="center"><img src="images/en/gathering.webp" alt="Albion Online gathering bot" width="620"></p>
 
-### 🎣 Fishing
+### 🎣 Albion fishing bot
 
 Tours the fish schools and treasure spots on your current map, casts to the right distance and plays the mini game. When a school is empty, it moves on to the next.
 
-<p align="center"><img src="images/en/fishing.webp" alt="🎣 Fishing" width="620"></p>
+<p align="center"><img src="images/en/fishing.webp" alt="Albion Online fishing bot" width="620"></p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 📈 Trading
+### 📈 Market and trading
 
 Shows the profit between cities after tax and fees. Listings far below their normal price get their own list.
 
-<img src="images/en/trading.webp" alt="📈 Trading" width="100%">
+<img src="images/en/trading.webp" alt="Albion Online market profit list" width="100%">
 
 </td>
 <td width="50%" valign="top">
 
-### 🚚 Transport
+### 🚚 Transport bot
 
 Plans the way between two places by zone color and never enters a color you have not allowed.
 
@@ -91,7 +94,7 @@ Choose whether to fight back or to retreat. Set the distance to keep from player
 </tr>
 </table>
 
-## 📱 Control it from Telegram
+## 📱 Control the bot from Telegram
 
 Link your panel to Telegram and stay in control when you are not at home. The bot answers only your own account.
 
@@ -124,6 +127,20 @@ Commands: `/status` `/screen` `/routes` `/stop`
 3. Sign in with your license key. Your term starts on your first sign-in.
 
 Updates arrive through the launcher.
+
+## Questions
+
+**Is this an Albion Online hack?**<br>
+Many people look for it under that name, but ZenoByte does not add silver or items to your account. It is a bot: it gathers, fishes, hunts and travels for you, and shows what is around you on a live map.
+
+**Is the Albion bot free?**<br>
+You can try it free for 1 day through our Discord server. After that you need a license.
+
+**Which resources can the gathering bot collect?**<br>
+Ore, wood, rock, fiber and hide. You choose the tier.
+
+**Can I get banned?**<br>
+Yes, that is possible. Using a bot may be against the rules of the game.
 
 ## 💬 Discord
 
